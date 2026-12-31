@@ -19,3 +19,9 @@ CAD, and local-first tools that run on my own machines.
 Embedded/hardware bring-up, signal processing, SDR, 3D modeling/CAD,
 and running local LLMs on consumer GPUs — with verification harnesses,
 because a model saying "done" isn't proof.
+
+## Attribution
+
+Built by Sumant Chennupati ([@SumChenn-Dev](https://github.com/SumChenn-Dev)).
+If you use or build on this work, please credit/tag me. MIT licensed —
+keep the copyright notice in copies and derivatives.
