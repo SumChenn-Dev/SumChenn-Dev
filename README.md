@@ -4,6 +4,15 @@ Electrical engineering graduate (University of Florida, 2026) building
 hardware-adjacent software: systems integration, testing/validation,
 CAD, and local-first tools that run on my own machines.
 
+<p align="center"><img src="assets/card-fan.svg" alt="Fanned project cards" width="100%"></p>
+
+<p align="center">
+<a href="https://github.com/SumChenn-Dev/health-rpg-motion-public"><img src="assets/health-rpg-motion-public.svg" alt="Health RPG Motion" width="24%"></a>
+<a href="https://github.com/SumChenn-Dev/health-rpg-public"><img src="assets/health-rpg-public.svg" alt="Health RPG" width="24%"></a>
+<a href="https://github.com/SumChenn-Dev/camera-exploration-lab"><img src="assets/camera-exploration-lab.svg" alt="Camera Lab" width="24%"></a>
+<a href="https://github.com/SumChenn-Dev/vhs-archival-pipeline-public"><img src="assets/vhs-archival-pipeline-public.svg" alt="VHS Pipeline" width="24%"></a>
+</p>
+
 ## Projects
 - **[Health RPG Motion](https://github.com/SumChenn-Dev/health-rpg-motion-public)** — Kinect V2 + MediaPipe pose tracking for rehab
   exercise, built during recovery from foot surgery. Local-first, no
