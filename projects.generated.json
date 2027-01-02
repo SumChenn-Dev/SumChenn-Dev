@@ -1,0 +1,52 @@
+[
+  {
+    "repo": "health-rpg-motion-public",
+    "title": "Health RPG Motion",
+    "color": "#0e7c66",
+    "short": "Kinect pose tracking for rehab exercise",
+    "description": "Kinect V2 + MediaPipe pose tracking for rehab exercise, built during recovery from foot surgery. Local-first, no raw-video retention.",
+    "url": "https://github.com/SumChenn-Dev/health-rpg-motion-public",
+    "order": 1,
+    "updated_at": ""
+  },
+  {
+    "repo": "health-rpg-public",
+    "title": "Health RPG",
+    "color": "#2563eb",
+    "short": "Local health journal + home hub",
+    "description": "Local health/training journal with provenance-backed Fitbit, Apple Health, and RENPHO importers. No cloud, no telemetry.",
+    "url": "https://github.com/SumChenn-Dev/health-rpg-public",
+    "order": 2,
+    "updated_at": ""
+  },
+  {
+    "repo": "camera-exploration-lab",
+    "title": "Camera Lab",
+    "color": "#7c3aed",
+    "short": "Offline camera experiments",
+    "description": "Offline-first Linux camera experiments with reproducible recording and analysis.",
+    "url": "https://github.com/SumChenn-Dev/camera-exploration-lab",
+    "order": 3,
+    "updated_at": ""
+  },
+  {
+    "repo": "vhs-archival-pipeline-public",
+    "title": "VHS Pipeline",
+    "color": "#ea580c",
+    "short": "Measured archival video encodes",
+    "description": "Family-tape digitization where every encode decision is measured (SSIM/PSNR), not guessed.",
+    "url": "https://github.com/SumChenn-Dev/vhs-archival-pipeline-public",
+    "order": 4,
+    "updated_at": ""
+  },
+  {
+    "repo": "mini-camera-panhead-pico-public",
+    "title": "Pico Pan Head",
+    "color": "#f59e0b",
+    "short": "Joystick servo camera mount",
+    "description": "Raspberry Pi Pico joystick/servo camera pan head with LCD, built through 14 firmware iterations.",
+    "url": "https://github.com/SumChenn-Dev/mini-camera-panhead-pico-public",
+    "order": 5,
+    "updated_at": ""
+  }
+]
